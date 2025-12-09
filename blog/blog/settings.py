@@ -47,6 +47,7 @@ INSTALLED_APPS = [
     'employeeDetails',
     'AuthorApp',
     'django_filters',
+    'gitApp',
 
 ]
 
