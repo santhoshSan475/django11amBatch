@@ -1,0 +1,17 @@
+{% extends 'myFirstApp/base.html' %}
+{% block content %}
+   <div class="card">
+       {% load static %}
+      <img src="{% static 'download.jpeg' %}" alt="Card Image">
+      <div class="card-content">
+        <h3>{{ name }}</h3>
+        <p>{{ value }}</p>
+        <p>{{description | truncatechars:50 }}</p>
+        <p>{{description | truncatewords:2 }}</p>
+        <p>{{description | cut:"H" }}</p>
+
+
+        <a href="{%  url 'about' %}">Read More</a>
+      </div>
+</div>
+{% endblock %}

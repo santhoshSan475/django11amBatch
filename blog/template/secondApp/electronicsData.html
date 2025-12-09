@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Electronics</title>
+</head>
+<body>
+  <h1>Electronics Price</h1>
+  <form action="{% url 'amount' %}">
+     <fieldset>
+         <legend>Electronics</legend>
+         <label>Laptop:<input type="text" name="laptop" id="laptop"></label><br><br>
+         <label>Mobiles:<input type="text" name="mobiles" id="mobiles"></label><br><br>
+         <label>Computer:<input type="text" name="computer" id="computer"></label><br><br>
+         <label>Fridge:<input type="text" name="fridge" id="fridge"></label><br><br>
+         <label>Television:<input type="text" name="television" id="television"></label><br><br>
+         <label>Air conditioner:<input type="text" name="ac" id="ac"></label><br><br>
+         <button type="submit">Submit</button>
+     </fieldset>
+  </form>
+</body>
+</html>

@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>register form</title>
+</head>
+<body>
+    <fieldset style="width:50%;">
+        <legend>Register Form</legend>
+     <form method="POST" autocomplete="off">
+         {% csrf_token %}
+         {{form.as_p}}
+       <button type="submit">submit</button>
+     </form>
+    </fieldset>
+</body>
+</html>

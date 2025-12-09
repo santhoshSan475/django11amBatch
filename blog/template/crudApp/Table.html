@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+</head>
+<body>
+    <h1>panCard Data</h1>
+    <table class="table">
+    <thead>
+        <tr>
+            <th>name</th>
+            <th>age</th>
+            <th>cardNumber</th>
+            <th>phoneNum</th>
+            <th>Email Addresss</th>
+            <th>Update data</th>
+            <th>Delete Data</th>
+        </tr>
+    </thead>
+    <tbody>
+       {% for d in data %}
+         <tr>
+             <td>{{d.name}}</td>
+             <td>{{d.age}}</td>
+             <td>{{d.cardNumber}}</td>
+             <td>{{d.phoneNum}}</td>
+             <td>{{d.email}}</td>
+             <td><button><a href="update/{{d.id}}/">Update</a></button></td>
+             <td><button><a href="{% url 'delete' d.id %}">Delete</a></button></td>
+         </tr>
+       {% endfor %}
+    </tbody>
+    </table>
+    <button class="btn btn-primary"><a href="{% url 'registerData' %}" style="color:white;">Register</a></button>
+</body>
+</html>
